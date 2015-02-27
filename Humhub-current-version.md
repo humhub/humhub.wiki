@@ -1,1 +1,1 @@
-Humhub version number:
+Humhub version number: 0.10.1
